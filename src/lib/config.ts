@@ -86,12 +86,12 @@ export const siteConfig = {
   { platform: 'youtube', url: 'https://youtube.com' },
   { platform: 'instagram', url: 'https://instagram.com' }
 ]),
-  gradientFrom: '#10b981',
-  gradientTo: '#34d399',
+  gradientFrom: '#818cf8',
+  gradientTo: '#c084fc',
   parallaxEnabled: true,
   fontFamily: 'Pretendard',
   galleryColumns: '3',
-  designPreset: 'terminal',
+  designPreset: 'midnight',
   gaId: process.env.NEXT_PUBLIC_GA_ID || null,
 };
 
